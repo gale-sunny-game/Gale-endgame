@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+  <title>Couple Quest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="c"></canvas>
+
+  <div id="ui">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brandTitle">Couple Quest</div>
+        <div class="brandSub">Cute co-op vibes, year-round</div>
+      </div>
+      <div class="pillRow">
+        <div class="pill">Level <span id="lvl">1</span></div>
+        <div class="pill">Hearts <span id="hearts">0</span></div>
+      </div>
+    </header>
+
+    <section id="menu" class="panel">
+      <h1 class="script">Welcome, lovebirds 💖</h1>
+      <p class="muted">A polished mobile-first demo. Smooth physics, parallax, particles, cute UI, real camera, real collisions.</p>
+
+      <div class="cards">
+        <div class="card">
+          <div class="cardTitle">Choose your duo</div>
+          <div class="duo">
+            <button id="pickGale" class="pick active"><span class="emoji">🌬️</span> Gale</button>
+            <button id="pickSunny" class="pick"><span class="emoji">🔥</span> Sunny</button>
+          </div>
+          <div class="note">You control the selected hero, the other follows and helps. Tap “Swap” anytime.</div>
+
+          <button id="playBtn" class="btn primary wide">Play</button>
+          <button id="howBtn" class="btn wide">How to play</button>
+        </div>
+
+        <div class="card">
+          <div class="cardTitle">Controls</div>
+          <ul class="list">
+            <li>Joystick: move</li>
+            <li>Jump</li>
+            <li>Ability 1, Ability 2</li>
+            <li>Swap: switch hero</li>
+            <li>Interact: keys, doors, switches</li>
+          </ul>
+          <div class="badges">
+            <div class="badge">✨ Smooth camera</div>
+            <div class="badge">💖 Particles</div>
+            <div class="badge">🎮 Game-feel</div>
+          </div>
+        </div>
+      </div>
+
+      <p class="tiny muted">Tip: rotate to landscape for the best feel.</p>
+    </section>
+
+    <section id="how" class="panel" style="display:none;">
+      <h2 class="script">How to play</h2>
+      <p class="muted">
+        Reach the exit together. Collect keys to open doors. Avoid hazards that counter your element.
+        Gale (🌬️) can dash and place a short-lived earth step. Sunny (🔥) can splash water and melt ice.
+      </p>
+      <div class="btnRow">
+        <button id="backBtn" class="btn primary">Got it</button>
+      </div>
+    </section>
+
+    <section id="toast" class="toast" aria-live="polite"></section>
+
+    <section id="touch" class="touch">
+      <div id="joy" class="joy" aria-label="joystick">
+        <div class="joyBase"></div>
+        <div id="knob" class="joyKnob"></div>
+      </div>
+
+      <div class="buttons">
+        <button id="jumpBtn" class="action">Jump</button>
+        <button id="a1Btn" class="action alt">Ability 1</button>
+        <button id="a2Btn" class="action alt2">Ability 2</button>
+        <button id="swapBtn" class="action soft">Swap</button>
+        <button id="intBtn" class="action soft2">Interact</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="levels.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
